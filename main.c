@@ -6,8 +6,9 @@ int main() {
   }
   long long tien = 0
   if( k<= 50){
-    tien = 1678LL * k;
-  } else if(k<= 100){
+    tien = 1LL* 1678 * k;
+  } 
+  else if(k<= 100){
     tien = 1678LL * 50 + 1734LL * (k - 50);
   } else if(k<= 200){
     tien = 1678LL * 50 + 1734LL * 50 + 2014LL * (k - 100); 
