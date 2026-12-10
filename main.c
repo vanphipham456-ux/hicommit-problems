@@ -2,7 +2,7 @@
 
 int main() {
   int k;
-  if scanf("%d", &k) {    
+  scanf("%d", &k) {    
   }
   long long tien = 0
   if( k <= 50){
@@ -17,7 +17,6 @@ int main() {
     tien = 1678LL * 50 + 1734LL * 50 + 2014LL * 100 + 2536LL * 100 + 2834LL * (k - 300);
   } else
     tien = 1678LL * 50 + 1734LL * 50 + 2014LL * 100 + 2536LL * 100 + 2834LL * 100 + (k - 400);
-  }
-  printf ("%lld\n", tien);
+  printf ("lld/n", tien);
   return 0;
-}
+  }
