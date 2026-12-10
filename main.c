@@ -2,7 +2,7 @@
 
 int main() {
   int k;
-  if (scanf("%d", &k) != 1){    
+  if (scanf("%d", &k) {    
   }
   long long tien = 0
   if( k <= 50){
