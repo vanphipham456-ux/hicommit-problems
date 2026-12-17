@@ -1,8 +1,8 @@
 #include <stdio.h>
-
 int main() {
   int d, m, y
   scanf("%d %d %d", &d, &m, &y );
+  
   if ( y <= 0 || m < 1 || m > 12 || d < 1 ){
     printf("INVALID");
   }
