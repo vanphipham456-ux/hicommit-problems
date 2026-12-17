@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main() {
-  int d, m, y
+  int d, m, y;
   scanf("%d %d %d", &d, &m, &y );
   
   if ( y <= 0 || m < 1 || m > 12 || d < 1 ){
