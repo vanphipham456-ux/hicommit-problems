@@ -10,8 +10,8 @@ int main() {
     if (d <= 31){
     printf("VALID");
   } else {
-      printf("INVALID");
-  } else if (m == 4 || m == 6 || m == 9 || m == 11){
+      printf("INVALID");}
+   else if (m == 4 || m == 6 || m == 9 || m == 11){
     if (d < 30){
       printf("VALID");
     } else {
