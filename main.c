@@ -22,7 +22,7 @@ int main() {
       printf("D+");
   }
    else if (dtb >= 4.0 && dtb < 5.0){
-     prinf("D");
+     printf("D");
    } else {
      printf("F");
    }
