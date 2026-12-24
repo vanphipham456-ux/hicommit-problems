@@ -5,7 +5,7 @@ int main() {
   int duong = 0, am = 0, khong = 0;
   scanf("%d", &x);
   for (int i = 0; i <= n; i++){
-    scanf("%d", &a);
+    scanf("%d", &x);
     if (x > 0){
       duong++;
     } else if (x < 0){
