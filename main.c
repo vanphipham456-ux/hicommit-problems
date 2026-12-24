@@ -6,9 +6,9 @@ int main() {
   if ( n < 2){
     printf("NO");
   }
-  for (int 1 = 2; i < n; i++){
+  for (int i = 2; i < n; i++){
     if (n % i == 0){
-      printf("NO")
+      printf("NO");
       return;
     }
   }
