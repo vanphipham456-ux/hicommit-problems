@@ -2,11 +2,11 @@
 
 int main() {
   int n, a;
-  int duong = 0; am = 0; khong = 0;
+  int duong = 0, am = 0, khong = 0;
   scanf("%d", &n);
   for (int i = 1; i <= n; i++){
     scanf(("%d", &a);
-    if (a < 0){
+    if (a > 0){
       duong++;
     }
     else if (a < 0){
